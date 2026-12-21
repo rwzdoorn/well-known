@@ -14,6 +14,7 @@ export default {
                 // Matches anything like /password-reset/XYZ
                 { "/": "/password-reset/*", "comment": "Matches /password-reset/* for OTP flow" },
                 { "/": "/email-change/*", "comment": "Matches email address verification links" },
+                { "/": "/guest-claim/*", "comment": "Matches guest account verification links" },
                 // Optional: Still support /deeplink= style for tests
                 { "/": "/deeplink=*", "comment": "general deeplink" },
                 // Optional: Root fallback
